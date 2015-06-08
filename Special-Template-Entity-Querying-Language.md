@@ -56,7 +56,7 @@ entity(label:startswith(foo)).entity(label:endswith(bar))
 If an entity does not meet the attribute expression requirements, the query fails and returns nothing.
 
 #### The check section
-The check section must have one attribute expression.
+The check section must have at least one attribute expression.
 The attributes available to checks:
 * id - Usually in the form chyyyyyyyy
 * label - Usually a human readable value
