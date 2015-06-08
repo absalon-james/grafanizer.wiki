@@ -61,7 +61,7 @@ The attributes available to checks:
 * id - Usually in the form chyyyyyyyy
 * label - Usually a human readable value
 
-**Only the first check matching the set of check attribute expressions is used in the following metric section. All others are discarded.**  If no checks are found satisfying the attribute expressions, the query fails and returns nothing. The first matching check's metrics will be used in the metric section.
+If no checks are found satisfying the attribute expressions, the query fails and returns nothing.
 
 ```shell
 # Example check sections
@@ -78,7 +78,7 @@ check(label:startswith(foo)).check(label:contains(bar))
 Attributes available to metrics:
 * name - Usually human readable.
 
-**Only the first metric matching the set of metric attribute expressions is returned. All others are discarded.** If no matching metrics are found, the query dies and returns nothing.
+If no matching metrics are found, the query dies and returns nothing.
 
 ```shell
 # Example metric sections
@@ -92,7 +92,7 @@ metric(label:startswith(foo)).metric(label:contains(bar))
 ```
 
 #### Putting it all together
-A successful query will return the entity, the matching check, and the matching metric which will be added to the context of the template.
+A successful query will return a list of (entity, check, metric) tuples. This information can then be iterated over to generate parts of dashboards.
 ```shell
 # I want to entities with checks containing cpu in the label and max_cpu_usage in the metric name
 entity().check(label:contains(cpu)).metric(name:contains(max_cpu_usage))
