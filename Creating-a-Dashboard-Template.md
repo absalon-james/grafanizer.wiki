@@ -4,6 +4,12 @@ A dashboard template is also a JSON document. It features much of the same JSON 
 
 It is possible to create a dashboard template by hand however, it is easier to create most of the dashboard in Grafana first, export the JSON, then alter the exported JSON as necessary to create the dashboard template.
 
-Let's say we would like to create a dashboard for every entity that has the cpu idle_percent_metric. There first step would be to create a grafana dashboard with a single row with a signle graph panel that graphs a single metric.
+Let's say we would like to create a dashboard for every entity that has the CPU idle_percent_metric.
 
-Example single row, single panel, single entity graph with a single metric.
+**Step 1**
+Create a grafana dashboard with a single row with a single graph panel that graphs a single metric.
+Example [[exported JSON|Example Exported JSON]] featuring a single row, single panel, single entity graph with a single metric.
+
+
+
+
