@@ -6,8 +6,8 @@ Grafanizer
 * [[Creating your first template|Creating a Dashboard Template]]
 
 ### Template Types
-* SingleEntity
-* MultiEntity
+* [[SingleEntity|Template Type Single Entity]]
+* [[MultiEntity|Template Type Multi Entity]]
 
 ### JSON Examples
 * [[Exported JSON of a Grafana dashboard|Example Exported JSON]]
