@@ -5,6 +5,10 @@ Grafanizer
 * [[How does it work?|how does it work?]]
 * [[Creating your first template|Creating a Dashboard Template]]
 
+### Template Types
+* SingleEntity
+* MultiEntity
+
 ### JSON Examples
 * [[Exported JSON of a Grafana dashboard|Example Exported JSON]]
 * [[Wrapped Exported JSON|Example Wrapped Exported JSON]]
