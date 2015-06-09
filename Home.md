@@ -4,6 +4,7 @@ Grafanizer
 * [[Why Grafanizer?|why]]
 * [[How does it work?|how does it work?]]
 * [[Creating your first template|Creating a Dashboard Template]]
+* [[Configuration|Configuration]]
 
 ### Template Types
 * [[SingleEntity|Template Type Single Entity]]
